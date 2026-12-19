@@ -148,6 +148,22 @@ The PHP application provides the interface for managing football activities, rec
 
 
 
+## Project Structure
+
+```text
+terrain-management/
+├── esp32/
+│   ├── gps_tracking.py
+│   └── scoreboard_environment.py
+├── database/
+│   └── terrain_schema.sql
+├── [PHP application files]
+├── csspfee.css
+└── README.md
+
+
+
+
 \## Database
 
 
